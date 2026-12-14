@@ -10,7 +10,12 @@ Imaginea animată 25% din lățime, 4 pași
 Tabelele 80%, centrat 
 Câmpul numeric (D) preț (lei): număr > 0, cu cel mult două zecimale
 
-Ca teme imi aleg Turism si Geografie (o sa fac despre o vacanta de a mea in Armenia)
+Ca teme imi aleg Turism si Geografie
+(o sa fac despre o vacanta de a mea in Armenia)
+
+2. 
+M am gandit mai bine si am mai facut un stil0 pt toate modificarile care nu tin neaaparat de butonul ala de swap
+Am facut si baza pentru toate paginile , cu tot ce ar avea nevoie
 
 
 

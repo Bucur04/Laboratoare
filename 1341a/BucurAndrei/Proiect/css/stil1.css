@@ -1,0 +1,42 @@
+/* Fundaluri obligatorii (Varianta V1 - verde) */
+#antet { background-color: #668032; color: white; padding: 15px; }
+nav    { background-color: #EBF7E3; padding: 10px; }
+#main  { background-color: #9BD770; padding: 20px; }
+footer { background-color: #375F1B; color: white; padding: 10px; }
+
+/* Meniul orizontal fără buline + butoane */
+ul { list-style-type: none; padding: 0; }
+li { display: inline-block; }
+
+.b {
+    background-color: #668032;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+.b:hover { background-color: #375F1B; }
+.activ   { background-color: #375F1B; font-weight: bold; }
+
+img { border: 5px solid #EBF7E3; }
+
+.animata {
+    width: 25%;
+    position: relative;
+    animation: plimbare 4s steps(4) infinite alternate;
+}
+
+@keyframes plimbare {
+    0%   { left: 0%; }
+    100% { left: 75%; }
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td { border: 1px solid #375F1B; padding: 8px; }
+tr:nth-child(even) { background-color: #EBF7E3; }
