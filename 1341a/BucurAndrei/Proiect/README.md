@@ -19,3 +19,9 @@ Am facut si baza pentru toate paginile , cu tot ce ar avea nevoie
 
 3.
 am facut scriptul care schimba stilul cu href si il salveaza ca stilAles
+am folosit Copilot sa rezolv o mica greseala de la commitu anterior , ca ap pus stil0 in Proiect , nu in Proiect/css
+si am pregatit logo ul armeniei
+
+4.
+
+
