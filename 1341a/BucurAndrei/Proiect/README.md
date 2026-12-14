@@ -1,0 +1,16 @@
+1. Varianta personală
+
+BUCUR => 5mod4 = 1 
+Voi folosi stilul V1
+
+Varianta V1   
+Schema stil1.css verde #66B032 #EBF7E3 #9BD770 #375F1B
+Schema stil2.css albastru #183BF0 #DDE3FD #798EF6 #0A2299
+Imaginea animată 25% din lățime, 4 pași
+Tabelele 80%, centrat 
+Câmpul numeric (D) preț (lei): număr > 0, cu cel mult două zecimale
+
+Ca teme imi aleg Turism si Geografie (o sa fac despre o vacanta de a mea in Armenia)
+
+
+
