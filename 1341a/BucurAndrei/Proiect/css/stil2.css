@@ -1,0 +1,13 @@
+#antet { background-color: #183BF0; color: white; }
+nav    { background-color: #DDE3FD; }
+#main  { background-color: #798EF6; }
+footer { background-color: #0A2299; color: white; }
+
+.b       { background-color: #183BF0; }
+.b:hover { background-color: #0A2299; }
+.activ   { background-color: #0A2299; }
+
+img { border: 10px solid #DDE3FD; }
+
+th, td { border: 1px solid #0A2299; }
+tr:nth-child(even) { background-color: #DDE3FD; }

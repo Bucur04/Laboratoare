@@ -17,5 +17,5 @@ Ca teme imi aleg Turism si Geografie
 M am gandit mai bine si am mai facut un stil0 pt toate modificarile care nu tin neaaparat de butonul ala de swap
 Am facut si baza pentru toate paginile , cu tot ce ar avea nevoie
 
-
-
+3.
+am facut scriptul care schimba stilul cu href si il salveaza ca stilAles
